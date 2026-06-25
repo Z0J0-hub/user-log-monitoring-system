@@ -1,0 +1,34 @@
+timestamp,username,full_name,role,action,ip_address,device,status,module,description
+2026-06-24 08:01:12,admin01,Admin Sistem,administrator,login,192.168.10.11,PC-ADMIN-01,success,auth,Login berhasil ke sistem
+2026-06-24 08:05:22,staff01,Budi Santoso,staff,login,192.168.10.21,PC-STAFF-01,success,auth,Login berhasil ke sistem
+2026-06-24 08:07:41,staff02,Siti Aminah,staff,login,192.168.10.22,PC-STAFF-02,success,auth,Login berhasil ke sistem
+2026-06-24 08:10:05,staff01,Budi Santoso,staff,view_dashboard,192.168.10.21,PC-STAFF-01,success,dashboard,Membuka dashboard utama
+2026-06-24 08:15:33,staff02,Siti Aminah,staff,view_report,192.168.10.22,PC-STAFF-02,success,report,Membuka laporan harian
+2026-06-24 08:20:10,finance01,Rina Putri,finance,login,192.168.10.31,PC-FINANCE-01,success,auth,Login berhasil ke sistem
+2026-06-24 08:25:49,finance01,Rina Putri,finance,export_report,192.168.10.31,PC-FINANCE-01,success,finance,Mengekspor laporan keuangan
+2026-06-24 08:31:17,staff03,Agus Pratama,staff,login,192.168.10.23,PC-STAFF-03,failed,auth,Password salah
+2026-06-24 08:31:44,staff03,Agus Pratama,staff,login,192.168.10.23,PC-STAFF-03,failed,auth,Password salah
+2026-06-24 08:32:10,staff03,Agus Pratama,staff,login,192.168.10.23,PC-STAFF-03,failed,auth,Password salah
+2026-06-24 08:32:36,staff03,Agus Pratama,staff,login,192.168.10.23,PC-STAFF-03,failed,auth,Password salah
+2026-06-24 08:33:01,staff03,Agus Pratama,staff,login,192.168.10.23,PC-STAFF-03,failed,auth,Password salah
+2026-06-24 08:35:14,staff03,Agus Pratama,staff,login,192.168.10.23,PC-STAFF-03,success,auth,Login berhasil setelah beberapa percobaan gagal
+2026-06-24 09:00:19,admin01,Admin Sistem,administrator,create_user,192.168.10.11,PC-ADMIN-01,success,user_management,Membuat akun user baru
+2026-06-24 09:12:50,admin01,Admin Sistem,administrator,change_role,192.168.10.11,PC-ADMIN-01,success,user_management,Mengubah role user staff menjadi supervisor
+2026-06-24 09:20:44,staff01,Budi Santoso,staff,update_profile,192.168.10.21,PC-STAFF-01,success,user_profile,Mengubah data profil pribadi
+2026-06-24 10:05:01,staff02,Siti Aminah,staff,download_file,192.168.10.22,PC-STAFF-02,success,document,Mengunduh dokumen internal
+2026-06-24 10:20:22,staff02,Siti Aminah,staff,delete_file,192.168.10.22,PC-STAFF-02,success,document,Menghapus dokumen internal
+2026-06-24 11:10:35,finance01,Rina Putri,finance,view_report,192.168.10.31,PC-FINANCE-01,success,finance,Membuka laporan transaksi
+2026-06-24 11:25:11,finance01,Rina Putri,finance,export_large_data,192.168.10.31,PC-FINANCE-01,success,finance,Mengekspor data transaksi dalam jumlah besar
+2026-06-24 12:05:47,staff04,Doni Saputra,staff,login,192.168.10.24,PC-STAFF-04,success,auth,Login berhasil ke sistem
+2026-06-24 13:15:04,staff04,Doni Saputra,staff,upload_file,192.168.10.24,PC-STAFF-04,success,document,Mengunggah dokumen kerja
+2026-06-24 14:22:31,staff01,Budi Santoso,staff,logout,192.168.10.21,PC-STAFF-01,success,auth,Logout dari sistem
+2026-06-24 15:02:18,staff02,Siti Aminah,staff,logout,192.168.10.22,PC-STAFF-02,success,auth,Logout dari sistem
+2026-06-24 17:45:50,admin01,Admin Sistem,administrator,login,192.168.10.11,PC-ADMIN-01,success,auth,Login setelah jam kerja
+2026-06-24 18:30:14,unknown,Unknown User,unknown,login,203.10.55.91,UNKNOWN-DEVICE,failed,auth,Percobaan login dari IP luar jaringan
+2026-06-24 18:30:40,unknown,Unknown User,unknown,login,203.10.55.91,UNKNOWN-DEVICE,failed,auth,Percobaan login dari IP luar jaringan
+2026-06-24 18:31:05,unknown,Unknown User,unknown,login,203.10.55.91,UNKNOWN-DEVICE,failed,auth,Percobaan login dari IP luar jaringan
+2026-06-24 18:31:31,unknown,Unknown User,unknown,login,203.10.55.91,UNKNOWN-DEVICE,failed,auth,Percobaan login dari IP luar jaringan
+2026-06-24 18:31:58,unknown,Unknown User,unknown,login,203.10.55.91,UNKNOWN-DEVICE,failed,auth,Percobaan login dari IP luar jaringan
+2026-06-24 19:10:44,staff01,Budi Santoso,staff,login,192.168.10.21,PC-STAFF-01,success,auth,Login di luar jam kerja
+2026-06-24 19:15:20,staff01,Budi Santoso,staff,download_file,192.168.10.21,PC-STAFF-01,success,document,Mengunduh dokumen di luar jam kerja
+2026-06-24 20:05:33,admin02,Admin Backup,administrator,delete_user,192.168.10.12,PC-ADMIN-02,success,user_management,Menghapus akun user

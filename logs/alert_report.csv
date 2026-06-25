@@ -1,0 +1,15 @@
+severity,rule,timestamp,username,ip_address,device,action,module,message,total_event
+CRITICAL,CRITICAL_ACTION,2026-06-24 20:05:33,admin02,192.168.10.12,PC-ADMIN-02,delete_user,user_management,User melakukan penghapusan akun.,1
+CRITICAL,FAILED_LOGIN_BY_IP,2026-06-24 18:31:58,unknown,203.10.55.91,UNKNOWN-DEVICE,login,auth,IP 203.10.55.91 mengalami 5 kali gagal login. Aktivitas ini dapat mengindikasikan brute force atau akses tidak sah.,5
+CRITICAL,EXTERNAL_IP_ACTIVITY,2026-06-24 18:31:58,unknown,203.10.55.91,UNKNOWN-DEVICE,login,auth,IP eksternal 203.10.55.91 melakukan 5 kali gagal login. Aktivitas ini sangat mencurigakan dan perlu diperiksa.,5
+CRITICAL,CRITICAL_ACTION,2026-06-24 11:25:11,finance01,192.168.10.31,PC-FINANCE-01,export_large_data,finance,User melakukan export data dalam jumlah besar.,1
+WARNING,AFTER_WORK_HOUR_ACTIVITY,2026-06-24 20:05:33,admin02,192.168.10.12,PC-ADMIN-02,delete_user,user_management,User admin02 melakukan aktivitas delete_user di luar jam kerja.,1
+WARNING,AFTER_WORK_HOUR_ACTIVITY,2026-06-24 19:15:20,staff01,192.168.10.21,PC-STAFF-01,download_file,document,User staff01 melakukan aktivitas download_file di luar jam kerja.,1
+WARNING,AFTER_WORK_HOUR_ACTIVITY,2026-06-24 19:10:44,staff01,192.168.10.21,PC-STAFF-01,login,auth,User staff01 melakukan aktivitas login di luar jam kerja.,1
+WARNING,FAILED_LOGIN_BY_USER,2026-06-24 18:31:58,unknown,203.10.55.91,UNKNOWN-DEVICE,login,auth,User unknown mengalami 5 kali gagal login. Aktivitas ini dapat mengindikasikan percobaan login tidak normal.,5
+WARNING,AFTER_WORK_HOUR_ACTIVITY,2026-06-24 17:45:50,admin01,192.168.10.11,PC-ADMIN-01,login,auth,User admin01 melakukan aktivitas login di luar jam kerja.,1
+WARNING,SENSITIVE_ACTION,2026-06-24 10:20:22,staff02,192.168.10.22,PC-STAFF-02,delete_file,document,User melakukan penghapusan file.,1
+WARNING,SENSITIVE_ACTION,2026-06-24 09:12:50,admin01,192.168.10.11,PC-ADMIN-01,change_role,user_management,User melakukan perubahan role.,1
+WARNING,FAILED_LOGIN_BY_USER,2026-06-24 08:33:01,staff03,192.168.10.23,PC-STAFF-03,login,auth,User staff03 mengalami 5 kali gagal login. Aktivitas ini dapat mengindikasikan percobaan login tidak normal.,5
+WARNING,FAILED_LOGIN_BY_IP,2026-06-24 08:33:01,staff03,192.168.10.23,PC-STAFF-03,login,auth,IP 192.168.10.23 mengalami 5 kali gagal login. Aktivitas ini dapat mengindikasikan brute force atau akses tidak sah.,5
+WARNING,SENSITIVE_ACTION,2026-06-24 08:25:49,finance01,192.168.10.31,PC-FINANCE-01,export_report,finance,User melakukan export laporan.,1
